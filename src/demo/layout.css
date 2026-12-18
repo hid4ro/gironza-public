@@ -1,0 +1,31 @@
+/* Hallmark · the demo strip shares the system stamped in src/index.css (tokens in src/tokens.css) */
+/* Size the original discussion view to the viewport space below the wrapping strip. */
+#root:has(> .demo-strip) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.demo-strip {
+  flex-shrink: 0;
+}
+
+#root:has(> .demo-strip) > .debate-app {
+  flex: 1;
+  min-height: 0;
+}
+
+#root:has(> .demo-strip) > .debate-app:has(> .debate-view) {
+  display: flex;
+  flex-direction: column;
+}
+
+#root:has(> .demo-strip):has(.debate-view) {
+  height: 100dvh;
+}
+
+#root:has(> .demo-strip) .debate-view {
+  flex: 1;
+  height: auto;
+  min-height: 0;
+}

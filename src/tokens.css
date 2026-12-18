@@ -1,0 +1,89 @@
+/* Gironza design tokens, defined once.
+ * Two grounds: the paper cue sheet (setup, dialogs) and the dark studio (the debate on air).
+ * accent (朱) is kept for the three go-actions: 討論を始める, 次の発言, 送る.
+ * live is the tally red: a seat on air, the auto-run lamp. */
+@theme static {
+  /* Paper: the cue sheet. */
+  --color-paper: oklch(96.8% 0.005 250);
+  --color-paper-2: oklch(99.2% 0.003 250);
+  --color-paper-3: oklch(93% 0.008 250);
+  --color-rule: oklch(86% 0.012 255);
+  --color-rule-strong: oklch(62% 0.02 258);
+  --color-ink: oklch(23% 0.04 262);
+  --color-ink-2: oklch(35% 0.035 262);
+  --color-ink-deep: oklch(16% 0.035 262);
+  --color-muted: oklch(47% 0.03 260);
+  --color-faint: oklch(58% 0.02 258);
+
+  /* Studio: the set the debate is played on. */
+  --color-studio: oklch(18.5% 0.028 264);
+  --color-studio-2: oklch(23.5% 0.03 264);
+  --color-studio-3: oklch(29% 0.032 264);
+  --color-studio-rule: oklch(38% 0.03 264);
+  --color-studio-ink: oklch(95.5% 0.008 264);
+  --color-studio-muted: oklch(76% 0.02 264);
+  --color-studio-faint: oklch(56% 0.022 264);
+  --color-on-dark: oklch(98.5% 0.005 264);
+  --color-set: oklch(26.5% 0.03 264);
+
+  /* Signals. */
+  --color-accent: oklch(55% 0.175 36);
+  --color-accent-deep: oklch(47% 0.16 34);
+  --color-accent-ink: oklch(99% 0.006 60);
+  --color-live: oklch(63% 0.22 27);
+  --color-live-off: oklch(33% 0.045 27);
+  --color-live-glint: oklch(86% 0.09 40);
+  /* The preview tally: green for whoever is up next (as in a broadcast switcher). */
+  --color-next: oklch(72% 0.19 150);
+  --color-next-glint: oklch(92% 0.09 150);
+  --color-focus: oklch(58% 0.2 36);
+  --color-error: oklch(47% 0.16 27);
+  --color-error-soft: oklch(95.5% 0.025 27);
+  --color-success: oklch(50% 0.09 163);
+  --color-shade: oklch(23% 0.04 262);
+  --color-me: oklch(98.5% 0.012 85);
+
+  /* Six speaker colours, calm enough for white names and initials (>= 5:1). */
+  --color-speaker-1: oklch(47.9% 0.117 257);
+  --color-speaker-2: oklch(52.5% 0.145 357);
+  --color-speaker-3: oklch(50.9% 0.086 164);
+  --color-speaker-4: oklch(52.7% 0.101 79);
+  --color-speaker-5: oklch(49.5% 0.127 298);
+  --color-speaker-6: oklch(50.2% 0.079 215);
+
+  /* The demo strip (?mode=demo). */
+  --color-demo-ground: oklch(21% 0.012 50);
+  --color-demo-ink: oklch(97% 0.012 70);
+  --color-demo-hover: oklch(99.5% 0.004 70);
+  --color-demo-mark: oklch(82% 0.14 85);
+
+  --font-body: "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+  --font-display: "Murecho", "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+
+  --radius-card: 8px;
+  --radius-btn: 6px;
+  --radius-tag: 4px;
+  --radius-pill: 999px;
+
+  /* The only shadow in the app (dialogs and the coach card). */
+  --shadow-soft: 0 1px 2px oklch(20% 0.03 262 / 0.08), 0 18px 40px -18px oklch(20% 0.03 262 / 0.45);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+:root {
+  color-scheme: light;
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+  --overlay: oklch(16% 0.035 262 / 0.62);
+  /* The plate under on-air graphics (supers, captions, the side super). */
+  --caption-plate: oklch(14% 0.03 264 / 0.84);
+  --selection: oklch(55% 0.175 36 / 0.2);
+  --knob-shadow: 0 1px 2px oklch(20% 0.03 262 / 0.3);
+  --gutter: 12px;
+  --speaker: var(--color-ink-2);
+}
+@media (min-width: 40rem) { :root { --gutter: 24px; } }

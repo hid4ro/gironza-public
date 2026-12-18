@@ -1,0 +1,39 @@
+/* Hallmark · the demo strip shares the system stamped in src/index.css (tokens in src/tokens.css) */
+.demo-strip {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  padding: calc(env(safe-area-inset-top, 0px) + 0.45rem) max(1rem, env(safe-area-inset-right, 0px)) 0.45rem max(1rem, env(safe-area-inset-left, 0px));
+  background: var(--color-demo-ground);
+  color: var(--color-demo-ink);
+  font: 700 0.8125rem/1.4 var(--font-body);
+}
+.demo-strip > span:first-child { display: inline-flex; align-items: center; gap: 0.5rem; }
+.demo-strip > span:first-child::before { content: "デモ"; flex: none; white-space: nowrap; padding: 0.05rem 0.5rem; border-radius: var(--radius-pill); background: var(--color-demo-mark); color: var(--color-demo-ground); font-size: 0.75rem; }
+.demo-strip .demo-actions { display: flex; gap: 0.5rem; align-items: center; }
+.demo-strip .demo-actions > :is(button, a) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  font: inherit;
+  white-space: nowrap;
+}
+.demo-strip a { color: var(--color-demo-ink); text-underline-offset: 3px; }
+.demo-strip button {
+  min-height: 36px;
+  padding: 0 0.9rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--color-demo-ink);
+  color: var(--color-demo-ground);
+  font: inherit;
+  cursor: pointer;
+}
+.demo-strip button:hover { background: var(--color-demo-hover); }
+.demo-strip button:active { transform: translateY(1px); }
+.demo-strip button:focus-visible, .demo-strip a:focus-visible { outline: 2px solid var(--color-demo-mark); outline-offset: 2px; }

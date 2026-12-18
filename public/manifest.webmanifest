@@ -1,0 +1,16 @@
+{
+  "name": "Gironza",
+  "short_name": "Gironza",
+  "description": "決めた議題で、AIの参加者どうしが討論するアプリ。途中で口を挟むこともできます。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#fffdf8",
+  "background_color": "#fffdf8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
